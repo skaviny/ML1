@@ -1,0 +1,13 @@
+Age,Salary,Gender,Purchased
+25,20000,Male,No
+30,30000,Female,Yes
+,25000,Female,No
+35,,Male,Yes
+40,50000,Female,Yes
+,60000,Female,No
+28,,Male,No
+50,70000,Male,Yes
+32,40000,Female,Yes
+45,,Male,Yes
+29,35000,Female,No
+,45000,Male,Yes
